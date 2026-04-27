@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>BRG/BG Bad Ischl</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+    background-color: #20b2aa;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #20b2aa;
+}
+
+/* Hauptbereich */
+main {
+    padding: 20px;
+}
+
+/* Karten */
+.card {
+    background-color: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Bilder */
+img {
+    max-width: 20%;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Meine Website</h1>
+    <p>Willkommen auf unserer Schul Homepage</p>
+</header>
+
+<nav>
+    <a href="#">Start</a>
+    <a href="#">Über uns</a>
+    <a href="news.html">News</a>
+    <a href="#">Kontakt</a>
+</nav>
+
+<main>
+
+```
+<div class="card">
+    <h2>Neues!</h2>
+    <p>Platzhalter</p>
+</div>
+
+<div class="card">
+    <h2>Ein Bild</h2>
+    <img src="logo.png" alt="">
+</div>
+
+<div class="card">
+    <h2>Kontakt</h2>
+    <p>Email: bgbadischl.sek@eduhi.at</p>
+</div>
+```
+
+</main>
+
+<footer>
+    <p>© 2026 Meine Website</p>
+</footer>
+
+</body>
+</html>

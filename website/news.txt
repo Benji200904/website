@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>News</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #20b2aa;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #20b2aa;
+}
+
+main {
+    padding: 20px;
+}
+
+.news {
+    background-color: white;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>News</h1>
+    <p>Aktuelle Neuigkeiten</p>
+</header>
+
+<nav>
+    <a href="website.html">Start</a>
+    <a href="news.html">News</a>
+</nav>
+
+<main>
+
+```
+<div class="news">
+    <h2>Neue Website online 🎉</h2>
+    <p>Heute wurde meine erste Website veröffentlicht!</p>
+</div>
+
+<div class="news">
+    <h2>Update geplant</h2>
+    <p>Bald kommen neue Inhalte und Bilder hinzu.</p>
+</div>
+
+<div class="news">
+    <h2>Projekt Schule</h2>
+    <p>Diese Seite wurde im Unterricht erstellt.</p>
+</div>
+```
+
+</main>
+
+<footer>
+    <p>© 2026 Meine Website</p>
+</footer>
+
+</body>
+</html>
